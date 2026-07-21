@@ -1,0 +1,1 @@
+FinIQ Product 1 Stage 5 Integrated POC. Upload app.py, requirements.txt, README.md and data/ to GitHub root. Streamlit main file: app.py. Synthetic validation metrics are not production claims.
